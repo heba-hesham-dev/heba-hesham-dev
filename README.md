@@ -15,7 +15,9 @@ UI/UX design is where I started, so I design my apps first, then build them end 
 | **[Calorify](https://github.com/heba-hesham-dev/calorify-app)** · [Live demo](https://calorify-app-rho.vercel.app) | AI nutrition tracking app: scan a meal photo, chat with an AI nutritionist, log meals in English or Arabic | Full-stack |
 | **[Calorify API](https://github.com/heba-hesham-dev/calorify-api)** | The backend for Calorify: Node.js, Express and Google Gemini | Backend |
 | **[Pet Adoption App](https://github.com/heba-hesham-dev/pet-adoption-app)** · [Live demo](https://pet-adoption-app-server.vercel.app) | Adopt a pet or offer one for adoption: requests and pet posts saved in MongoDB, photo uploads to the cloud, confirmation emails. Built from my own Figma design | Full-stack |
-**Tools:** React Native · Expo · TypeScript · JavaScript · Node.js · Express · MongoDB · Mongoose · Cloudinary · Git · Vercel
+| **[Calorify Landing Page](https://github.com/heba-hesham-dev/calorify-landing-page)** · [Live site](https://calorify-landing-page.vercel.app) | The landing page from our Calorify graduation project, with animated SVG logo, responsive layout and CSS animations | Frontend |
+
+**Tools:** React Native · Expo · TypeScript · JavaScript · HTML · CSS · Tailwind CSS · Node.js · Express · MongoDB · Mongoose · Cloudinary · Git · Vercel
 
 ## 🤖 AI Automation
 
